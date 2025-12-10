@@ -26,7 +26,8 @@ This module visualizes the fundamental difference between uninformed search (Dij
   * **Algorithms:** Dijkstra, A\* (Manhattan, Euclidean, Chebyshev).
   * **Key Features:** Visualized "Open Set" (Frontier) and "Closed Set".
   * **Visual:**
-    *(Placeholder: Screenshot of A* finding a path)\*
+    <img width="1502" height="1098" alt="Seg2" src="https://github.com/user-attachments/assets/dc0fa2d7-27e5-472a-b797-12bac5cffbfe" />
+
 
 -----
 
@@ -38,7 +39,8 @@ This module introduces weighted graphs. Users can paint different terrains (Road
 
   * **Features:** Terrain painting (Road cost=1, Swamp cost=10), Global Cost Heatmap visualization.
   * **Visual:**
-    *(Placeholder: Screenshot of a path avoiding a swamp with heatmap on)*
+    <img width="1502" height="1098" alt="Seg3_1" src="https://github.com/user-attachments/assets/15f40f9e-e62b-4f0c-9515-6887fabc617a" />
+
 
 -----
 
@@ -53,7 +55,8 @@ This module simulates a changing environment. Users can interrupt a path by plac
     2.  **Local Replanning:** Splices the path and only repairs the blocked segment.
     3.  \**D* Lite:\*\* An incremental heuristic search algorithm that efficiently repairs paths by propagating cost changes (Wavefront visualization).
   * **Visual:**
-    *(Placeholder: Screenshot of D* Lite propagating red/green waves)\*
+    <img width="1502" height="1098" alt="Seg3_2" src="https://github.com/user-attachments/assets/7ec0dcfc-be0d-4905-8e20-77a511008084" />
+
 
 -----
 
@@ -66,7 +69,8 @@ A comparative demo showing the difference between standard A\* and JPS on a unif
   * **Algorithms:** A\* vs. JPS.
   * **Features:** Toggleable JPS mode, visualization of Jump Points (Purple nodes).
   * **Visual:**
-    *(Placeholder: Screenshot comparing nodes explored between A* and JPS)\*
+    <img width="1502" height="1098" alt="Seg_3_3" src="https://github.com/user-attachments/assets/123f26f9-cf20-470d-b110-8663987d42c6" />
+
 
 -----
 
@@ -81,7 +85,8 @@ The final boss of the workshop. This demo handles multiple units moving towards 
       * **Naive Mode:** Units collide and enter threat zones.
       * **Coordinated Mode:** Units wait for each other (flanking) and strictly avoid enemy detection radii.
   * **Visual:**
-    *(Placeholder: Screenshot of units flanking an enemy threat zone)*
+    <img width="1502" height="1098" alt="Seg4" src="https://github.com/user-attachments/assets/86404081-5cf1-4eb1-ab4b-00f91cae3be4" />
+
 
 -----
 
@@ -115,6 +120,3 @@ While specific controls are displayed on the UI of each demo, the general contro
   * **R**: Reset Map / Simulation.
   * **Number Keys (1, 2, 3...)**: Switch between Algorithms/Modes.
 
-## 📝 License
-
-This project is for educational purposes. Feel free to use and modify it for learning pathfinding algorithms.
