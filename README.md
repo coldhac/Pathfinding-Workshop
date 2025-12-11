@@ -98,6 +98,45 @@ The final boss of the workshop. This demo handles multiple units moving towards 
   * **Visual:**
     <img width="1502" height="1098" alt="Seg4" src="https://github.com/user-attachments/assets/86404081-5cf1-4eb1-ab4b-00f91cae3be4" />
 
+## 🧪 Labs
+
+The `/labs` folder contains hands-on exercises to deepen your understanding of pathfinding concepts. Complete these after watching the corresponding demos.
+
+### Lab 3: Heuristics Comparison (`/labs/Seg3`)
+
+**Objective:** Understand how different heuristics affect pathfinding performance.
+
+**Task:**
+
+- Run the provided test maps with different heuristics (Manhattan, Euclidean, Chebyshev)
+- Compare the `nodes_explored` metric for each heuristic
+- Document which heuristic performs best for different map types and explain why
+
+**Key Questions:**
+
+- Which heuristic explores fewer nodes on open maps vs. maze-like maps?
+- How does the grid movement pattern (4-way vs. 8-way) affect heuristic performance?
+
+### Lab 4: Tactical Pathfinding (`/labs/Seg4`)
+
+**Objective:** Extend basic pathfinding to handle tactical scenarios.
+
+**Core Task: Enemy Avoidance**
+
+- Modify the heuristic function to add a dynamic penalty based on proximity to enemies
+- The penalty should be proportional to the distance from the nearest enemy
+- Test your implementation and observe how paths curve around threat zones
+
+**Bonus Task: Collision Avoidance**
+
+- Implement a simple Space-Time Reservation Table
+- When a unit commits to occupying a tile at time `t`, prevent other units from claiming the same tile at the same time
+- Test with multiple units moving simultaneously to verify collision-free paths
+
+**Expected Outcomes:**
+
+- Units should naturally avoid enemy threat zones while still reaching their goals
+- Multiple units should coordinate their movements without colliding
 
 -----
 
