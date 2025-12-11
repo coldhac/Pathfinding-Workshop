@@ -2,6 +2,17 @@
 
 This repository contains the source code for the **"Progressive Pathfinding"** workshop. It is a structured series of interactive demos built with **Python** and **Pygame**, designed to teach pathfinding concepts ranging from basic grid search to complex tactical multi-agent coordination.
 
+## 📚 Course Resources
+
+Access the complete course materials including video lectures, presentations, and additional resources:
+
+🔗 **[Course Repository on Google Drive](https://drive.google.com/drive/folders/1Gps3eJhc1E6jCP6snqv-qEbdUnfwTge_?usp=drive_link)**
+
+This folder contains:
+- 📹 Video lectures explaining each concept
+- 📊 PowerPoint presentations 
+- 📝 Additional learning resources
+
 ## 🛠️ Prerequisites & Installation
 
 To run these demos, you need Python installed on your machine along with the `pygame` library.
